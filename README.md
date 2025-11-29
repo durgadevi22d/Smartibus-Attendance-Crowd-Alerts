@@ -73,24 +73,6 @@ Version Control
 
 ## Output
 
-<!--Embed the Output picture at respective places as shown below as shown below-->
-#### Output 1 – Home page
-<img width="1563" height="1013" alt="Screenshot 2025-11-23 000630" src="https://github.com/user-attachments/assets/b7f9bcdc-3216-416f-84d4-7980102bd2a3" />
-
-
-
-#### Output2 - Student's Dashboard
- <img width="1561" height="1017" alt="Screenshot 2025-11-23 000653" src="https://github.com/user-attachments/assets/343454ea-84ac-4afa-9ed7-384481e6d537" />
-
-
-#### Output3 - Parent's Dashboard
-
-<img width="1564" height="1020" alt="Screenshot 2025-11-23 000711" src="https://github.com/user-attachments/assets/1445016b-ee6c-4749-8c2b-06a0198932ad" />
-
-
-#### Output3 - Driver's Dashboard
-
-<img width="1563" height="1019" alt="Screenshot 2025-11-23 000732" src="https://github.com/user-attachments/assets/9ca6fd58-4e04-45cc-8af3-72eade4db8bd" />
 
 
 
